@@ -1,12 +1,7 @@
 {
-  "count": 295,
-  "uniques": 139,
+  "count": 302,
+  "uniques": 145,
   "clones": [
-    {
-      "timestamp": "2026-12-18T00:00:00Z",
-      "count": 17,
-      "uniques": 11
-    },
     {
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 7,
@@ -71,6 +66,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 15,
       "uniques": 11
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 24,
+      "uniques": 16
     }
   ]
 }
